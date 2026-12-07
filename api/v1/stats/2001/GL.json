@@ -2,10 +2,27 @@
   "year": "2001",
   "year_semantics": "enactment",
   "entity": "GL",
-  "total": 21,
-  "categorized": 21,
+  "total": 22,
+  "categorized": 22,
   "uncategorized": 0,
   "by_type": {
+    "Verordnung": {
+      "total": 6,
+      "by_topic": {
+        "I C/3 Ausweisschriften": 1,
+        "IV E Stipendien": 1,
+        "VI C/1 Allgemeines, Kantons- und Gemeindesteuern": 1,
+        "VII E Energie": 1,
+        "VIII B/6 Schadendienst": 1,
+        "VIII E/21 Allgemeines und Organisatorisches": 1
+      },
+      "by_global_category": {
+        "1.10.80 Ausweise": 1,
+        "4.100.20 Schulgelder": 1,
+        "7.60.20 Gewässerschutz": 1,
+        "8.70.70 Alimentenbevorschussung": 1
+      }
+    },
     "Verordnung des Parlaments (Dekret)": {
       "total": 5,
       "by_topic": {
@@ -31,21 +48,6 @@
       "by_global_category": {
         "7.70.10 Landschaftsschutz": 1,
         "6.10.30 Staatsbeiträge, Subventionen": 1
-      }
-    },
-    "Verordnung": {
-      "total": 5,
-      "by_topic": {
-        "IV E Stipendien": 1,
-        "VI C/1 Allgemeines, Kantons- und Gemeindesteuern": 1,
-        "VII E Energie": 1,
-        "VIII B/6 Schadendienst": 1,
-        "VIII E/21 Allgemeines und Organisatorisches": 1
-      },
-      "by_global_category": {
-        "4.100.20 Schulgelder": 1,
-        "7.60.20 Gewässerschutz": 1,
-        "8.70.70 Alimentenbevorschussung": 1
       }
     },
     "Reglement": {
@@ -77,6 +79,15 @@
     }
   },
   "by_topic_tree": [
+    {
+      "identifier": "I",
+      "title": "Verfassung und Rechte des Volkes",
+      "total": 1,
+      "own": 1,
+      "by_type": {
+        "Verordnung": 1
+      }
+    },
     {
       "identifier": "II",
       "title": "Organisation des Kantons und der Gemeinden",
@@ -147,12 +158,33 @@
     {
       "identifier": "1",
       "title": "Staat",
-      "total": 1,
+      "total": 2,
       "own": 0,
       "by_type": {
+        "Verordnung": 1,
         "Verordnung des Parlaments (Dekret)": 1
       },
       "children": [
+        {
+          "identifier": "1.10",
+          "title": "Grundlagen",
+          "total": 1,
+          "own": 0,
+          "by_type": {
+            "Verordnung": 1
+          },
+          "children": [
+            {
+              "identifier": "1.10.80",
+              "title": "Ausweise",
+              "total": 1,
+              "own": 1,
+              "by_type": {
+                "Verordnung": 1
+              }
+            }
+          ]
+        },
         {
           "identifier": "1.20",
           "title": "Behörden",
@@ -410,7 +442,7 @@
     }
   ],
   "languages_available": {
-    "de": 21
+    "de": 22
   },
   "available_years_for_entity": [
     "1800",
